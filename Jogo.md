@@ -11,6 +11,7 @@ Funcionalidades do jogo:
 * Ligar a lanterna: Se o jogador achar uma lanterna ele pode ligar a qualquer momento do jogo para visualizar o que ele encontrará nos seus possíveis caminhos (esquerda, direita).
 
 #### Funcionalidades básicas
-* Criar um cenário: Criação do labirinto para o jogo.
-* Mostrar o labirinto: O labirinto é mostrado no final do jogo.
+* Criar um cenário: Deve ser permitida a criação de um labirinto para o jogo. 
+* Mostrar o labirinto: No final do jogo deve ser mostrado o labirinto.
+* Mostrar os caminhos possíveis: A cada jogada deve ser apresentado os possíveis caminhos para o jogador 
 
