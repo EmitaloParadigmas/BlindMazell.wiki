@@ -1,6 +1,6 @@
 ## O paradigma Funcional
 
-A mudança de paradigma inicialmente foi complicada pela dificuldade de pensar funcionalmente. Essa dificuldade foi explicitada na tentativa de sobreescrita de variavéis e no uso de funções com _loops_.
+Inicialmente, a mudança de paradigma foi complicada pela dificuldade de pensar de forma funcional. Essa dificuldade foi explicitada na tentativa de sobreescrita de variavéis e no uso de funções com _loops_, por exemplo.
 
 Com o desenvolvimento do trabalho essa dificuldade foi atenuada e percebeu-se que o paradigma é bastante interessante e poderoso e tem uma grande aplicabilidade.
 
