@@ -1,4 +1,4 @@
-## **Blind Mazell**
+![Blind Mazell](http://i.imgur.com/ikUVjsP.png)
 
 > [O que é o jogo](Jogo)
 
