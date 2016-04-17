@@ -4,11 +4,25 @@ Esse labirinto não é mostrado ao jogador, o que faz jus ao nome (Labirinto às
 Funcionalidades do jogo:
 
 #### Ações no jogo
+* Inserir o nome: O jogador insere o seu nome no início do jogo.
+
+* Escolher o labirinto: O jogador pode escolher o labirinto que deseja jogar.
+
 * Andar no labirinto: O jogador pode andar para a esquerda ou para a direita, ou então voltar para onde estava
   * A cada passo no labirinto o jogador pode não encontrar nada ou encontrar: uma **Chave**, uma 
 **Porta**, uma **Espada**, um **Urso**, um **Buraco** ou uma **Lanterna**.
 
-* Ligar a lanterna: Se o jogador achar uma lanterna ele pode ligar a qualquer momento do jogo para visualizar o que ele encontrará nos seus possíveis caminhos (esquerda, direita). Assim que usada, a lanterna é retirada da mochila do jogador.
+* Ações para os 'objetos':
+   * **Chave**: Se o jogador encontrar uma chave ele a pega.
+   * **Porta**: Se o jogador encontrar uma porta ele só segue em diante se possuir a chave da porta. 
+   * **Buraco**: Se o jogador encontrar um buraco ele cai e ele perde o jogo.
+   * **Espada**: Se o jogador encontrar uma espada ele a pega.
+   * **Lanterna**: Se o jogador encontrar uma lanterna ele a pega e pode ligar a qualquer momento, mas apenas uma vez.
+   * **Urso**: Se o jogador encontrar um urso e não tiver uma espada ele morre e perde o jogo, se ele tiver uma espada ele mata o urso e a espada é retirada da mochila do jogador.
+
+* Ligar a lanterna: O jogador ao ligar a lanterna pode visualizar o que ele encontrará nos seus possíveis caminhos (esquerda, direita). Assim que usada, a lanterna é retirada da mochila do jogador.
+
+* Abrir a porta: A porta é aberta automaticamente se o jogador possuir a chave daquela porta.
 
 #### Funcionalidades básicas
 * Criar um cenário: Deve ser permitida a criação de um labirinto para o jogo. 
