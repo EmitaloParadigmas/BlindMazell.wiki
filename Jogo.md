@@ -14,15 +14,17 @@ Funcionalidades do jogo:
 
 * Ações para os 'objetos':
    * **Chave**: Se o jogador encontrar uma chave ele a pega.
-   * **Porta**: Se o jogador encontrar uma porta ele só segue em diante se possuir a chave da porta. 
+   * **Porta**: Se o jogador encontrar uma porta ele:
+       * Segue em diante se possuir a chave da porta
+       * Não passa se não possuir a chave da porta 
    * **Buraco**: Se o jogador encontrar um buraco ele cai e ele perde o jogo.
    * **Espada**: Se o jogador encontrar uma espada ele a pega.
    * **Lanterna**: Se o jogador encontrar uma lanterna ele a pega e pode ligar a qualquer momento, mas apenas uma vez.
-   * **Urso**: Se o jogador encontrar um urso e não tiver uma espada ele morre e perde o jogo, se ele tiver uma espada ele mata o urso e a espada é retirada da mochila do jogador.
+   * **Urso**: Se o jogador encontrar um urso:
+       * Sem uma espada o jogador morre e perde o jogo.
+       * Com uma espada ele mata o urso e a espada é retirada da mochila do jogador.
 
 * Ligar a lanterna: O jogador ao ligar a lanterna pode visualizar o que ele encontrará nos seus possíveis caminhos (esquerda, direita). Assim que usada, a lanterna é retirada da mochila do jogador.
-
-* Abrir a porta: A porta é aberta automaticamente se o jogador possuir a chave daquela porta.
 
 #### Funcionalidades básicas
 * Criar um cenário: Deve ser permitida a criação de um labirinto para o jogo. 
