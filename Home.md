@@ -2,6 +2,6 @@
 
 > [O que é o jogo](Jogo)
 
-> [Diagrama de módulos](Modulos)
+> [Diagrama de módulos](Módulos)
 
 > [Relato sobre o paradigma](Relato)
