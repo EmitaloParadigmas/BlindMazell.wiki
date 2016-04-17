@@ -7,6 +7,6 @@ Com o desenvolvimento do trabalho essa dificuldade foi atenuada e percebeu-se qu
 ## A linguagem Haskell
 Em relação a linguagem utilizada também houve uma dificuldade inicial dada a grande diferença de sintaxe para as outras linguagens. 
 
-Explorando a linguagem foram identificados recursos bastante poderosos e com o desenvolvimento do trabalho foi possível entender melhor o funcionamento da linguagem e do paradigma funcional.
+Explorando a linguagem foram identificados recursos bastante poderosos e com o desenvolvimento do trabalho foi possível entender melhor o funcionamento do Haskell e do paradigma funcional.
 
-No geral, o grupo usaria a linguagem novamente para contextos adequados até em substituição de linguagens mais conhecidas, dadas as facilidades que a plataforma oferece.
+No geral, o grupo usaria a linguagem novamente para contextos adequados, até em substituição de linguagens mais conhecidas, dadas as facilidades que a plataforma oferece.
