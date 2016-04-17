@@ -5,7 +5,7 @@ Funcionalidades do jogo:
 
 #### Ações no jogo
 * Andar no labirinto: O jogador pode andar para a esquerda ou para a direita, ou então voltar para onde estava
-  * A cada passo no labirinto o jogador pode encontrar não encontrar nada ou encontrar: uma **Chave**, uma 
+  * A cada passo no labirinto o jogador pode não encontrar nada ou encontrar: uma **Chave**, uma 
 **Porta**, uma **Espada**, um **Urso**, um **Buraco** ou uma **Lanterna**.
 
 * Ligar a lanterna: Se o jogador achar uma lanterna ele pode ligar a qualquer momento do jogo para visualizar o que ele encontrará nos seus possíveis caminhos (esquerda, direita).
